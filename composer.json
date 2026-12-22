@@ -1,0 +1,9 @@
+{
+  "name": "app/farmer-pdf-vercel",
+  "description": "Farmer PDF generator API deployed on Vercel",
+  "require": {
+    "php": "^8.4",
+    "tecnickcom/tcpdf": "^6.7",
+    "setasign/fpdi": "^2.6"
+  }
+}
